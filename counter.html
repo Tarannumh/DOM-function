@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #num {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+    }
+
+    button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        padding: 10px 20px;
+        border-radius: 5px;
+        border: none;
+        background-color: #007BFF;
+        
+    }
+</style>
+
+<body>
+    <span id="num">0</span>
+    <button onclick="counter()">counter</button>
+
+    <script>
+        let count = 0;
+
+        function counter() {
+            count++
+            document.querySelector("#num").innerHTML = count
+
+
+        }
+    </script>
+</body>
+
+</html>

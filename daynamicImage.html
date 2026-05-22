@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image</title>
+</head>
+<style>
+    #image {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+
+<body>
+    <img id=image alt="">
+    <button onclick="changeImage()">change img</button>
+
+    <script>
+        let images = [
+            "./ChatGPT Image Nov 25, 2025, 08_40_07 AM.png",
+            "./WhatsApp Image 2025-11-25 at 5.19.19 PM.jpeg"
+
+        ]
+
+
+        let i = 0
+        function changeImage() {
+            i++
+            if (i >= images.length) {
+                i = 0
+            }
+            document.getElementById("image").src = images[i]
+
+
+
+        }
+    </script>
+</body>
+
+</html>

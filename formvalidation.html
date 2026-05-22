@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Validation</title>
+</head>
+
+<body>
+
+    <input type="text" id="num">
+    <input type="password" id="pass">
+
+    <button onclick="validatForm()">Submit</button>
+
+    <p id="msg"></p>
+
+    <script>
+
+        function validatForm() {
+
+            let name = document.getElementById("num").value;
+            let pass = document.getElementById("pass").value;
+
+
+            if (name == "" || pass == "") {
+
+                document.getElementById("msg").innerHTML = "pls fill the form";
+
+            }
+
+            else {
+                document.getElementById("msg").innerHTML = name + " " + pass
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

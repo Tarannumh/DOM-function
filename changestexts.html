@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="text"> </h1>
+    <button onclick="changeText()">change text</button>
+
+
+    <script>
+        let string = [
+            "hello  my name is tannu",
+            "i am learning js",
+            "i am loving it"
+        ]
+        let i = 0
+        function changeText() {
+
+            i++
+            if (i >= string.length) {
+                i = 0
+            }
+            document.getElementById("text").innerHTML = string[i];
+
+
+
+        }
+
+    </script>
+</body>
+
+</html>
